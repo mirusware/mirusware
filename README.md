@@ -28,10 +28,9 @@
 <br>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mirusware&show_icons=true&hide_border=true&bg_color=00000000&title_color=FFFFFF&icon_color=FFFFFF&text_color=8B8B92&ring_color=FFFFFF&custom_title=Stats" width="48%" alt="Stats"/>
-  <img src="https://raw.githubusercontent.com/mirusware/mirusware/main/cards/profile-details.svg?v=2" width="48%" alt="Commitments"/>
-  <br>
   <img src="https://raw.githubusercontent.com/mirusware/mirusware/main/cards/productive-time.svg?v=2" width="48%" alt="Time Graph"/>
+  <br>
+  <img src="https://raw.githubusercontent.com/mirusware/mirusware/main/cards/profile-details.svg?v=2" width="48%" alt="Commitments"/>
   <img src="https://streak-stats.demolab.com?user=mirusware&hide_border=true&background=00000000&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=8B8B92&dates=8B8B92&stroke=3A3A3A" width="48%" alt="Streak"/>
 </div>
 
